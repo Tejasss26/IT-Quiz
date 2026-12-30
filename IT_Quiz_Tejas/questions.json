@@ -1,0 +1,103 @@
+[
+    {
+        "question": "What does HTML stand for?",
+        "options": [
+            "Hyper Text Markup Language",
+            "High Text Machine Language",
+            "Home Tool Markup Language",
+            "Hyperlink Text Management Language"
+        ],
+        "answer": 0
+    },
+    {
+        "question": "Which language is used to style a webpage?",
+        "options": [
+            "Java",
+            "CSS",
+            "SQL",
+            "Python"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "What does CPU stand for?",
+        "options": [
+            "Computer Processing Unit",
+            "Central Program Utility",
+            "Central Processing Unit",
+            "Control Processing User"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Which of these is a database management system?",
+        "options": [
+            "Google Chrome",
+            "Adobe Photoshop",
+            "Visual Studio Code",
+            "MySQL"
+        ],
+        "answer": 3
+    },
+    {
+        "question": "Which language makes a webpage interactive?",
+        "options": [
+            "JavaScript",
+            "HTML",
+            "CSS",
+            "SQL"
+        ],
+        "answer": 0
+    },
+    {
+        "question": "Which of these is an operating system?",
+        "options": [
+            "Microsoft Word",
+            "Windows",
+            "Google",
+            "HTML"
+        ],
+        "answer": 1
+    },
+    {
+        "question": "What does RAM stand for?",
+        "options": [
+            "Read Access Memory",
+            "Rapid Application Module",
+            "Random Access Memory",
+            "Remote Address Machine"
+        ],
+        "answer": 2
+    },
+    {
+        "question": "Which SQL command is used to retrieve data?",
+        "options": [
+            "DELETE",
+            "UPDATE",
+            "INSERT",
+            "SELECT"
+        ],
+        "answer": 3
+    },
+    {
+        "question": "Which protocol is commonly used to access secure websites?",
+        "options": [
+            "HTTPS",
+            "FTP",
+            "SMTP",
+            "SSH"
+        ],
+        "answer": 0
+    },
+    {
+        "question": "What does URL stand for?",
+        "options": [
+            "Universal Request Link",
+            "Uniform Resource Locator",
+            "User Reference Language",
+            "Unified Router Location"
+        ],
+        "answer": 1
+    }
+     
+]

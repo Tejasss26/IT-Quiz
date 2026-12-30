@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IT Basics Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>IT Basics Quiz</header>
+
+    <!-- Welcome page -->
+    <section id="welcome" class="screen">
+        <div class="welcome-card">
+            <div class="icon">&lt;/&gt;</div>
+            <h1>Welcome to the IT Quiz</h1>
+            <p>Test your knowledge of basic IT concepts.</p>
+            <ul>
+                <li>10 multiple-choice questions</li>
+                <li>1 mark for each correct answer</li>
+                <li>Skip or revisit any question</li>
+            </ul>
+            <button id="startButton" onclick="startQuiz()" disabled>Let's start the quiz</button>
+            <p id="loadMessage" role="status">Loading questions...</p>
+        </div>
+    </section>
+
+    <!-- Quiz page -->
+    <main id="quiz" hidden>
+        <aside class="sidebar">
+            <h2>Questions</h2>
+            <p id="progress">0 of 10 answered</p>
+            <div id="questionNumbers"></div>
+
+            <div class="legend"><span class="answered"></span> Answered</div>
+            <div class="legend"><span class="visited"></span> Visited, not answered</div>
+            <div class="legend"><span class="unvisited"></span> Not visited</div>
+        </aside>
+
+        <section class="question-area">
+            <p id="questionCount" class="question-count"></p>
+            <h2 id="questionText"></h2>
+            <div id="options"></div>
+
+            <div class="navigation">
+                <button id="previousButton" class="secondary" onclick="previousQuestion()">Previous</button>
+                <button id="nextButton" onclick="nextQuestion()">Next</button>
+                <button id="submitButton" onclick="submitQuiz()" hidden>Submit quiz</button>
+            </div>
+        </section>
+    </main>
+
+    <!-- Result page -->
+    <section id="result" class="screen" hidden>
+        <div class="welcome-card">
+            <div class="icon success">✓</div>
+            <h1>Quiz completed!</h1>
+            <p>Your total score</p>
+            <h2 id="score"></h2>
+            <p id="resultDetails"></p>
+            <button onclick="startQuiz()">Try again</button>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>

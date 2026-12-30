@@ -1,0 +1,260 @@
+* {
+    box-sizing: border-box;
+}
+
+[hidden] {
+    display: none !important;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f6fa;
+    color: #19243a;
+}
+
+header {
+    background: #234ebb;
+    color: white;
+    padding: 20px 32px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+h1, h2 {
+    margin-top: 0;
+}
+
+p {
+    color: #526079;
+    line-height: 1.5;
+}
+
+/* Welcome and result screens */
+.screen {
+    min-height: calc(100vh - 66px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 24px;
+}
+
+.welcome-card {
+    width: 100%;
+    max-width: 500px;
+    background: white;
+    border: 1px solid #dce2ed;
+    padding: 36px;
+    border-radius: 14px;
+    text-align: center;
+}
+
+.icon {
+    margin: 0 auto 20px;
+    background: #e9efff;
+    color: #234ebb;
+    border-radius: 12px;
+    padding: 14px;
+    width: 62px;
+    font-size: 23px;
+    font-weight: bold;
+}
+
+.welcome-card ul {
+    text-align: left;
+    line-height: 2;
+    margin: 24px 0;
+    padding-left: 24px;
+}
+
+#loadMessage:empty {
+    display: none;
+}
+
+/* Left side: 4/12 columns. Right side: 8/12 columns. */
+#quiz {
+    display: flex;
+    min-height: calc(100vh - 66px);
+}
+
+.sidebar {
+    width: 33.3333%;
+    background: white;
+    border-right: 1px solid #dce2ed;
+    padding: 32px;
+}
+
+.question-area {
+    width: 66.6667%;
+    padding: 36px;
+}
+
+#questionNumbers {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 12px;
+    margin: 26px 0;
+}
+
+.number {
+    aspect-ratio: 1;
+    padding: 8px 0;
+    font-size: 19px;
+    border: 1px solid transparent;
+    color: #19243a;
+}
+
+/* Three question statuses */
+.answered {
+    background: #bdebc9;
+    color: #145c2e;
+    border-color: #7cce92;
+}
+
+.visited {
+    background: #ffed9b;
+    color: #795100;
+    border-color: #e6c34f;
+}
+
+.unvisited {
+    background: #ffc5c5;
+    color: #942323;
+    border-color: #ec9292;
+}
+
+.current {
+    outline: 3px solid #234ebb;
+    outline-offset: 2px;
+}
+
+.legend {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin: 15px 0;
+    font-size: 15px;
+}
+
+.legend span {
+    width: 18px;
+    height: 18px;
+    border: 1px solid;
+    border-radius: 4px;
+}
+
+.question-count {
+    color: #234ebb;
+    font-weight: bold;
+}
+
+#questionText {
+    font-size: 26px;
+    line-height: 1.4;
+    margin-bottom: 28px;
+}
+
+.option {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    padding: 18px;
+    margin-bottom: 14px;
+    background: white;
+    border: 1px solid #dce2ed;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.option input {
+    accent-color: #234ebb;
+    width: 18px;
+    height: 18px;
+    flex-shrink: 0;
+}
+
+.option:has(input:checked) {
+    border-color: #234ebb;
+    background: #e9efff;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    border-top: 1px solid #dce2ed;
+    padding-top: 24px;
+    margin-top: 30px;
+}
+
+button {
+    font-family: inherit;
+    font-size: 16px;
+    font-weight: bold;
+    padding: 12px 24px;
+    border: 1px solid transparent;
+    border-radius: 8px;
+    background: #234ebb;
+    color: white;
+    cursor: pointer;
+}
+
+button:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+button:hover:not(:disabled) {
+    filter: brightness(0.95);
+}
+
+button:focus-visible {
+    outline: 3px solid #7194f1;
+    outline-offset: 3px;
+}
+
+.secondary {
+    background: white;
+    border-color: #dce2ed;
+    color: #19243a;
+}
+
+#score {
+    color: #234ebb;
+    font-size: 60px;
+    margin: 18px 0;
+}
+
+.success {
+    background: #bdebc9;
+    color: #145c2e;
+}
+
+@media (max-width: 700px) {
+    #quiz {
+        flex-direction: column;
+    }
+
+    .sidebar, .question-area {
+        width: 100%;
+        padding: 22px;
+    }
+
+    .sidebar {
+        border-right: none;
+        border-bottom: 1px solid #dce2ed;
+    }
+
+    #questionNumbers {
+        grid-template-columns: repeat(5, 1fr);
+    }
+
+    #questionText {
+        font-size: 22px;
+    }
+
+    .welcome-card {
+        padding: 24px;
+    }
+}
